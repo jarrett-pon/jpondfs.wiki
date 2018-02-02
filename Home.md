@@ -10,3 +10,4 @@ Welcome to the DFS Project wiki!
 * [ ] Create real stats with AI/DS from Course (finish course?)
 * [ ] Add unit/integration/functional tests
 * [ ] Use docker?
+* [ ] Use dynamic programming to do optimization 
