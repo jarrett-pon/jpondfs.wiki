@@ -9,3 +9,4 @@ Welcome to the DFS Project wiki!
 * [ ] Backend node.js? API in Scala?
 * [ ] Create real stats with AI/DS from Course (finish course?)
 * [ ] Add unit/integration/functional tests
+* [ ] Use docker?
