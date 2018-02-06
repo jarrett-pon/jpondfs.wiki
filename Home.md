@@ -18,3 +18,10 @@ Short term
 * [ ] Change back to node? Maybe something different. Learn how to do this with AWS.
 * [ ] Use docker to make AWS easier????
 * [ ] Use type script? Think of other new or cool tech to use???? Not just things I know.
+
+Currently
+* [ ] Set up database using RDS in AWS for mlb stats. Including table structure,stats,teams, etc
+* [ ] Fill stats with mlb api and scraping for all active players (all players on 40 man roster)
+* [ ] Make a way to check that 40 man rosters are updated
+* [ ] create api that exposes data in database (graphql with scala???)
+* [ ] After api is done, then create react app that grabs all data needed or the app? There is a middle step of LU optimization and ML/AI to determine points. How to incorporate node.js layer between api and react (if needed???)
